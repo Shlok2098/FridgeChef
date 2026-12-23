@@ -1,0 +1,12 @@
+French_Toast 15 1 3 bread milk sugar
+Onion_Sandwich 10 1 3 bread onion butter
+Omelette 10 0 4 eggs onion tomato salt
+Boiled_Eggs 10 0 2 eggs salt
+Masala_Maggi 10 1 4 maggi onion tomato masala
+Jeera_Rice 25 1 4 rice cumin ghee salt
+Dal_Tadka 35 1 6 dal onion tomato garlic cumin ghee
+Aloo_Paratha 30 1 5 flour potato masala salt butter
+Poha 20 1 5 poha onion potato peanuts salt
+Egg_Fried_Rice 20 0 5 rice eggs onion oil salt
+Paneer_Bhurji 20 1 5 paneer onion tomato masala oil
+Lemon_Rice 20 1 5 rice lemon peanuts oil salt
