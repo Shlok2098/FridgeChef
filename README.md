@@ -2,7 +2,7 @@
 
 A console program in C that suggests recipes from the ingredients you already have. It ranks each recipe by how much of it you can make and lists what's missing.
 
-Made as a group project for Software Development Fundamentals 1 (SDF-1) at JIIT Noida, first semester, 2026.
+Made for Software Development Fundamentals 1 (SDF-1) at JIIT Noida, first semester, 2026.
 
 ## What it does
 
@@ -48,7 +48,3 @@ Structures, arrays, strings, pointers, dynamic memory, file handling and bubble 
 - Ingredients must be one word, such as `green_chilli`
 - Names of 30 or more characters are not handled safely
 - Holds up to 50 recipes and 50 pantry items
-
-## Credits
-
-Group project by three students. The code was written with AI.
